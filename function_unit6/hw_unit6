@@ -1,0 +1,48 @@
+1. What is an argument and a parameter, how are they similar, how are they different.
+2. If we were inside a function, how can we return the value `42`?
+3. How is returning a value different from printing it out?
+4. Create functions based on the following:
+   - a) A function that takes no arguments and simply prints "hello"
+   - b) A function that takes a name, and prints out a message "Hello, name".
+   - c) A function that takes two numbers and returns their sum.
+   - d) A function that takes someones age and returns `True` if they can vote, `False` if they can't.
+   - e) A function that takes a number (n) and asks the user to enter n numbers and returns the total.
+#a
+     def argue():
+        print(argue)
+
+     argue(hello)
+#b
+     def name(names):
+        print(f"Hello {name}!")
+     
+     name("Amy")
+     
+  #c
+     def num(a, b):
+       return(a + b)
+     
+     answer = num(9,16)
+     
+     print(answer)
+     
+     #d
+     def age(ages):
+      age = input("Age: ")
+        if age >= 18: 
+            return (true)
+        else: 
+            retur(false)
+  
+
+     #e
+     def num(n):
+        total = 0
+
+        for n in range(n):
+            number = int(input("Enter a number: "))
+            total = total + number
+        return total 
+    answer = num (3) 
+    print(answer) 
+     
