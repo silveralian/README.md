@@ -102,7 +102,7 @@ return age >= 18:
 #4e
 def sum_of_n_numbers(): 
    for_in range(n): 
-   num = int(input()) 
-   total += num 
+      num = int(input()) 
+      total += num 
 
-print (total)
+return (total)
