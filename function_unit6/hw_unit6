@@ -16,7 +16,7 @@
      def name(names):
         print(f"Hello {name}!")
      
-     name("Amy")
+     names("Amy")
      
   #c
      def num(a, b):
@@ -45,4 +45,64 @@
         return total 
     answer = num (3) 
     print(answer) 
-     
+
+
+____________________________________________________________
+teacher version 
+#1 -
+argument = info sent to function
+when you call the funtion s
+draw_clouds (45, 100)
+45 is an argument 
+100 is an argument 
+
+parameter = 
+when defining a function 
+we define what arguments needs to be sent 
+theses are "rules" for how the functions is called. 
+parameter is another word for rule 
+
+#2 
+return 42 
+
+#3 
+return 42 
+print(42) #save it here 
+
+#4a
+def say_hello() 
+   print("hello")
+
+#4b 
+def hello_to(name):
+   print(f"Hello, {name}!")
+(optional)
+user_name = input("enter you name!: ")
+hello_to(user_name)
+
+#4c
+def add(a, b):
+   return a+b
+add(6, 7)
+
+first = int(input()) 
+second = int(input())
+add(first, second)
+
+#4d
+def can_vote (age): 
+   if age >= 18: 
+      return true 
+   else: 
+      return false
+or 
+
+return age >= 18: 
+
+#4e
+def sum_of_n_numbers(): 
+   for_in range(n): 
+   num = int(input()) 
+   total += num 
+
+print (total)
