@@ -42,7 +42,7 @@ def month_name(month: int) -> str:
     elif month == 12:
         result = "December"
     else:
-        result = "Invalid month"
+        result = "error"
 
     return result
 
