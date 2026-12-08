@@ -1,0 +1,15 @@
+#1. TypeError occurs because a string cannot be divided by an integer.
+
+#2. TypeError occurs because a Boolean value cannot be added to a string.
+
+#3. ZeroDivisionError occurs because a number cannot be divided by zero.
+
+#4. NameError occurs because the variable name has not been defined.
+
+#5. SyntaxError occurs because the print statement has incorrect syntax and parentheses.
+
+#6. ValueError occurs because "one hundred" cannot be converted into an integer.
+
+#7. ValueError occurs because "50.79" is a decimal string that cannot be directly converted into an integer using int().
+
+#8. SyntaxError occurs because the string is missing a closing quotation mark.
