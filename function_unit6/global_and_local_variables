@@ -1,0 +1,20 @@
+#Q1
+def get_ten_points():    global points    points = points + 10points = 0get_ten_points()
+
+#Q2
+5
+5
+10
+5
+
+#Q3
+5
+5
+10
+10
+
+#Q4
+A NameError occurs because a is a local variable inside the function. It cannot be accessed outside the function.
+
+#Q5
+def create_variable():    global a    a = 5create_variable()print(a)
