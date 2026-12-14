@@ -1,0 +1,46 @@
+#a
+print(final_marks[6])
+#b 
+index=int(input("Enter index: "))
+print(final_marks[index])
+
+#c 
+final marks[index] += 10 
+
+#d 
+for mark in range(len(final_marks):
+  if i != index: 
+    final_marks[i] = 65 
+____________________
+xxxxxxxxxxxxxxxxxxxx
+if i == index:
+  continue 
+elif
+xxxxxxxxxxxxxxxxxxxx
+____________________
+#2 
+#get the words 
+words = [] 
+while True:
+  w = input("Enter word (empty to stop): ")
+  if w == "":
+    break 
+  words.append(w)
+____________
+words = input("Enter words on the line").split(" ") 
+
+
+#count color occurance
+has_color = False 
+has_colour = False 
+
+for word in words:
+  if word == "colour":
+    has_colour = True
+  elif word == "color":
+    has_color = True 
+#check for consistancy
+if has_color and has_color:
+  print("inconsistent")
+else:
+  print("consistent")
